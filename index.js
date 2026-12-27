@@ -21,7 +21,7 @@ app.get('/', (req, res) => {
 
 // Custom static 404 page
 app.use((req, res) => {
-  res.status(404).sendFile(path.join(__dirname, "frontend", "404.html"));
+  res.status(404).sendFile(path.join(__dirname, "frontend", "notfound.html"));
 });
 
 // ==== Start server on port 80 ====

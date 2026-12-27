@@ -22,6 +22,15 @@ footer strong a:hover{
     width: 13rem;
     transform: translateY(-0.5rem);
 }
+
+footer .logo{
+    transition: transform 0.5s cubic-bezier(.12,.72,.26,.9);
+}
+
+footer .logo:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
 .footer-container-a{
     display: flex;
     justify-content: center;
