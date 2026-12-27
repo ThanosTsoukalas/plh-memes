@@ -1,0 +1,159 @@
+@font-face {
+	font-family: 'Gotham Book';
+	src: url('/assets/fonts/Gotham/Gotham-Book.otf');
+}
+
+@font-face {
+	font-family: 'Gotham Regular';
+	src: url('/assets/fonts/Gotham/Gotham-Medium.otf');
+}
+
+/* START OF GLOBAL STYLES */
+
+:root {
+	/* This is the color configuration for light mode */
+	--color-text-grey: #404041;
+	--color-not-quite-black : #242629;
+	--color-actually-black : #000000;
+	--color-body-bg :rgb(253, 253, 253);
+	--color-web-engine-red : rgb(183, 0, 0);
+	--color-web-engine-red-dark: rgb(126, 0, 0);
+	--color-web-engine-dark : rgb(158, 0, 0);
+	--color-highlight-red : rgb(183, 0, 0);
+	--color-highlight-red-extreme : rgb(183, 0, 0);
+	--color-link-blue : rgb(0, 132, 255);
+	--color-grey-white : #f8f8f8;
+	--color-really-light-grey : rgb(206, 206, 206);
+	--color-grey-a : rgb(142, 142, 142);
+	--color-grey-b : rgb(115, 115, 115);
+	--color-shadow : rgba(128, 128, 128, 0.15);
+	--color-window-shadow : rgba(166,166,166,0.66);
+	--color-window-bg-color : #f1f1f1;
+	--color-window-border : #d3d3d3;
+	--color-window-text : #404041;
+	--color-control-strip-bg-color : rgb(241, 241, 241);
+	--color-dashboard-sidebar-red : rgb(183, 0, 0);
+	--color-made-in-greece-strip : rgb(240, 240, 240);
+	--color-choice-card-border : rgb(219, 219, 219);
+	--color-input-border : grey;
+	--color-pp-contents-bg: rgb(224, 224, 224);
+	
+	--global-monospace-font: monospace;
+
+	/* GOTHAM - UNCOMMENT TO USE */
+	--global-heading-font: 'Gotham Regular', 'Helvetica Neue', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	--global-font: 'Gotham Book', 'Helvetica Neue', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	--global-button-font: 'Gotham Regular', 'Helvetica Neue', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	--global-bold-font: 'Gotham Regular', 'Helvetica Neue', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.darkmode{
+	--color-text-grey: #e1e1e1;
+	--color-not-quite-black : #242629;
+	--color-actually-black : #000000;
+	--color-body-bg :#242629;
+    --color-web-engine-red : rgb(183, 0, 0);
+	--color-web-engine-red-dark: rgb(86, 0, 0);
+	--color-web-engine-dark : rgb(158, 0, 0);
+	--color-highlight-red : rgb(191, 0, 0);
+	--color-highlight-red-extreme : rgb(236, 3, 3);
+	--color-link-blue : rgb(0, 183, 255);
+	--color-grey-white : #363636;
+    --color-really-light-grey : rgb(58, 58, 58);
+	--color-grey-a : rgb(188, 188, 188);
+	--color-grey-b : rgb(115, 115, 115);
+	--color-shadow : rgba(59, 59, 59, 0.1);
+	--color-window-shadow : rgba(81, 81, 81, 0.441);
+	--color-window-bg-color: #c4c4c4;
+	--color-window-border : #c4c4c4;
+	--color-window-text: rgb(58, 58, 58);
+	--color-control-strip-bg-color : rgb(57, 57, 57);
+	--color-dashboard-sidebar-red : rgb(135, 0, 0);
+	--color-made-in-greece-strip : #3c3c3c;
+	--color-choice-card-border : #363636;
+	--color-input-border : grey;
+	--color-pp-contents-bg: #363636;
+}
+
+html{
+	height: 100vh;
+	font-size: 16px;
+	background-color: var(--color-body-bg);
+}
+body {
+	font-family: var(--global-font);
+	color: var(--color-text-grey);
+	overflow-x: hidden;
+	justify-content: center;
+	margin: 0;
+	padding: 0;
+	height: 100vh;
+    letter-spacing: -0.5px;
+}
+/* ---------------------------------- Content Arrangers ---------------------------------------- */
+.content{
+    padding: 1rem;
+    position: relative;
+    top: 6rem;
+}
+
+/* ---------------------------------- Text ---------------------------------------------------- */
+
+
+h1,h2{
+    text-align: center;
+    max-width: 50rem;
+    font-family: var(--global-bold-font);
+}
+
+p{
+    color: var(--color-grey-a);
+    max-width: 50rem;
+}
+
+p strong{
+    color: var(--color-text-grey);
+}
+
+strong{
+    font-family: var(--global-bold-font);
+}
+
+.divlink{
+    cursor: default;
+    color: var(--color-text-grey);
+}
+a{
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+    color: var(--color-link-blue);
+}
+
+.linebreak{
+	overflow-wrap: break-word;
+  	hyphens: auto;
+}
+
+
+/* -------------------------------------- Buttons -------------------------------------- */
+button{
+    background-color: var(--color-text-grey);
+    font-family: var(--global-bold-font);
+    color: white;
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+    margin: 0.6rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: var(--color-grey-a);
+}
+
